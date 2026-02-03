@@ -16,6 +16,6 @@ class Program
         var result = await response.Content.ReadAsStringAsync();
 
         Console.WriteLine($"Результат умножения: {result}");
-        Console.ReadLine();
+        Console.ReadLine(); 
     }
 }
